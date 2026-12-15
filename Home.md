@@ -5,20 +5,20 @@
 ```mermaid
 %%{init: {"theme":"base","themeVariables":{"primaryColor":"#FFF9E6","primaryTextColor":"#001970","primaryBorderColor":"#001970","lineColor":"#001970","textColor":"#001970"}}}%%
 flowchart LR
-  HUB["Colorado-Startups/mentor-leaderboard<br/>14 Mentors · 10 Verified Addresses"] -->|GitHub Pages JSON| PULL["Colorado-Startups/website<br/>scripts/sources/pull.mjs"]
+  HUB["Colorado-Startups/mentor-leaderboard<br/>14 Mentors · 12 Verified Addresses"] -->|GitHub Pages JSON| PULL["Colorado-Startups/website<br/>scripts/sources/pull.mjs"]
   PULL --> MAIN["coloradostartups.org/mentors/<br/>+ /mcp/mentorus/server-card"]
   PULL --> REG["6 Regional Workers<br/>10 Surfaces Each"]
 ```
 
-## KPIs & Dual-Pillar Metrics (`2026-12-14`)
+## KPIs & Dual-Pillar Metrics (`2026-12-15`)
 
 | Metric | Value | Notes |
 |---|---|---|
-| Ranked Programs | `14` mentors (`10` verified street addresses) | Shipped in [PR #1](https://github.com/Colorado-Startups/mentor-leaderboard/pull/1) and [PR #5](https://github.com/Colorado-Startups/mentor-leaderboard/pull/5) |
-| `# Metric` | **Time Mentored** (past-year hours) | Measured founder mentoring hours across the past 12 months |
-| `Karma Metric` | **World Impact Karma** (`7` criteria, `5` tiers) | Community impact rating alongside time commitment |
+| Ranked Programs | `14` mentors (`12` verified street addresses) | Shipped in [PR #1](https://github.com/Colorado-Startups/mentor-leaderboard/pull/1), [PR #5](https://github.com/Colorado-Startups/mentor-leaderboard/pull/5), and [PR #6](https://github.com/Colorado-Startups/mentor-leaderboard/pull/6) (Unreasonable Group + SCORE Denver + `sba.gov` host validation) |
+| `# Metric` | **Time Mentored** (past-year hours) | Measured founder mentoring hours via rolling `/mentors/nominate/` |
+| `Karma Metric` | **World Impact Karma** (`7` criteria, `5` tiers) | Live `/mentors/rate/` + `/api/mentor-ratings` (`N >= 5`, `m = 10`) |
 | Live Feeds & MCP | [`/mentors/`](https://coloradostartups.org/mentors/) · [`mentor-leaderboard.json`](https://coloradostartups.org/data/mentor-leaderboard.json) · [`mentorus/server-card`](https://coloradostartups.org/mcp/mentorus/server-card) | Synced across `coloradostartups.org` + all 6 regional Workers (`70/70` live) |
-| GitHub Tracking | [Project #44 (Mentor Leaderboard)](https://github.com/orgs/Colorado-Startups/projects/44) | Follow-up intake schema + `/mentors/rate/` tracked in [website#310](https://github.com/Colorado-Startups/website/issues/310) |
+| GitHub Tracking | [Project #44 (Mentor Leaderboard)](https://github.com/orgs/Colorado-Startups/projects/44) | `0` open issues (`website#310` closed, Track 12B `PR #6` Done) |
 
 ## Regional Distribution (`2026-12-14`)
 
