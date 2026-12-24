@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/Colorado-Startups/brand/v5.0.0/dist/crests/colorado-startups-512.png" alt="Colorado Startups crest" width="96">
+<img src="https://raw.githubusercontent.com/Colorado-Startups/brand/v5.10.0/dist/crests/colorado-startups-512.png" alt="Colorado Startups crest" width="96">
 
 # Mentor Leaderboard Wiki (`Colorado-Startups/mentor-leaderboard`)
 
@@ -19,6 +19,7 @@ flowchart LR
 | `Karma Metric` | **World Impact Karma** (`7` criteria, `5` tiers) | Live `/mentors/rate/` + `/api/mentor-ratings` (`N >= 5`, `m = 10`) |
 | Live Feeds & MCP | [`/mentors/`](https://coloradostartups.org/mentors/) · [`mentor-leaderboard.json`](https://coloradostartups.org/data/mentor-leaderboard.json) · [`mentorus/server-card`](https://coloradostartups.org/mcp/mentorus/server-card) | Synced across `coloradostartups.org` + all 6 regional Workers (`70/70` live) |
 | GitHub Tracking | [Project #44 (Mentor Leaderboard)](https://github.com/orgs/Colorado-Startups/projects/44) | `0` open issues (`website#310` closed, Track 12B `PR #6` Done) |
+| Hero Agents (Decision 147) | Mentorus is a Hero Agent run by Colorado Startups. It is read-only, powered by AI, can make mistakes, and answers only from Colorado mentor program data. | [`brand@v5.10.0`](https://github.com/Colorado-Startups/brand/releases/tag/v5.10.0), [`PR #18`](https://github.com/Colorado-Startups/mentor-leaderboard/pull/18) |
 | `#rate-karma` Anchor | `karma-mentors` (`karma_mentors` in D1) | [coloradostartups.org/mentors/rate/#rate-karma](https://coloradostartups.org/mentors/rate/#rate-karma); verified community members submit in one step ([PR #15](https://github.com/Colorado-Startups/mentor-leaderboard/pull/15)) |
 
 ## Regional Distribution (`2026-12-14`)
